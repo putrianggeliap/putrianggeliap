@@ -1,8 +1,6 @@
 # Halo semua! 👋  
 
-Perkenalkan, nama saya **Putri Anggelia Puspa**.  
-
-Saya adalah mahasiswa **D4 Survei Pemetaan dan Informasi Geografis** di Universitas Pendidikan Indonesia.  
+Perkenalkan, nama saya **Gia**.  
 
 Saya memiliki minat pada bidang **Geographic Information System (GIS), penginderaan jauh, pemetaan, serta analisis data spasial**.  
 
